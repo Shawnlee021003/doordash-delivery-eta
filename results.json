@@ -1,0 +1,35 @@
+{
+  "n_train": 157748,
+  "n_test": 39438,
+  "best_iter": 141,
+  "results": {
+    "Baseline (historical mean)": {
+      "RMSE_min": 18.73,
+      "MAE_min": 13.91,
+      "within_10min_pct": 45.24,
+      "RMSE_vs_baseline_pct": 0.0
+    },
+    "Ridge regression": {
+      "RMSE_min": 15.38,
+      "MAE_min": 11.2,
+      "within_10min_pct": 55.78,
+      "RMSE_vs_baseline_pct": 17.9
+    },
+    "LightGBM": {
+      "RMSE_min": 14.98,
+      "MAE_min": 10.75,
+      "within_10min_pct": 58.7,
+      "RMSE_vs_baseline_pct": 20.0
+    }
+  },
+  "top_features_pct": {
+    "store_mean_duration": 32.5,
+    "outstanding_per_dasher": 25.9,
+    "hour": 7.8,
+    "est_non_prep_duration": 6.4,
+    "estimated_store_to_consumer_driving_duration": 6.1,
+    "subtotal": 4.6,
+    "dayofweek": 3.8,
+    "store_order_count": 2.9
+  }
+}
